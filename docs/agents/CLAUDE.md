@@ -46,7 +46,8 @@ it, call it together with other work, not in a step of its own.
   text' --new 'text'`. Several edits or files, all or nothing: `kx edit --stdin`
   with whole lines under `@@@ file f`, `@@@ old`, `@@@ new`
 - Data: `kx json f ['jq query']`, the same for `yaml` and `csv`; without a query,
-  an outline. `kx http get URL`, `kx ws URL`
+  an outline. `--with p=prices.csv` gives the query a second file as `$p`.
+  `kx http get URL`, `kx ws URL`
 - Media: `kx img`, `kx video`, `kx audio`, `kx svg`. `kx video sheet` (`--rect`:
   a close-up) and `kx svg render` make an image to look at; `kx video sample`
   measures a colour in a region over time.
